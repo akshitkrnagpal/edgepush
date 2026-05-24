@@ -28,12 +28,12 @@
     "@edgepush/orpc": "workspace:*",
     "better-auth": "^1.6.11",
     "drizzle-orm": "^0.45.2",
-    "hono": "^4.12.19",
+    "hono": "^4.12.22",
     "jose": "^6.2.3",
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260517.1",
+    "@cloudflare/workers-types": "^4.20260524.1",
     "drizzle-kit": "^0.31.10",
     "tsup": "^8.3.5",
     "typescript": "^6.0.2"
