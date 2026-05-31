@@ -15,7 +15,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@orpc/server": "^1.14.3",
+    "@orpc/server": "^1.14.4",
     "zod": "^4.4.3"
   },
   "devDependencies": {
