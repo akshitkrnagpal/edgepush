@@ -22,18 +22,18 @@
   },
   "dependencies": {
     "@edgepush/server": "workspace:*",
-    "better-auth": "^1.6.11",
+    "better-auth": "^1.6.23",
     "drizzle-orm": "^0.45.2",
-    "hono": "^4.12.19",
+    "hono": "^4.12.27",
     "jose": "^6.2.3",
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.16.6",
+    "@cloudflare/vitest-pool-workers": "^0.18.0",
     "@cloudflare/workers-types": "^4.20260517.1",
     "drizzle-kit": "^0.31.10",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.6",
-    "wrangler": "^4.92.0"
+    "vitest": "^4.1.9",
+    "wrangler": "^4.107.0"
   }
 }
